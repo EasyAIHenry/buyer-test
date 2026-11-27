@@ -1,0 +1,1 @@
+A live 2-session class for small business owners. In two evenings you learn to make short AI videos for your business, using tools you can try for free. Class price: SGD 199. You finish session two with one real video ready to post. This is an example pitch; replace it with your own.
