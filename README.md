@@ -8,6 +8,8 @@ Free. No sign-up. No key. Three Claude skills and two small scripts, by [Henry C
 your idea  ->  100 simulated buyers  ->  who buys, who passes, why  ->  fix the offer  ->  test again
 ```
 
+Beginner guide with pictures: [Beginner-Guide.pdf](Beginner-Guide.pdf)
+
 ## What it does
 
 1. `/buyer-idea` asks four plain questions and writes your pitch down.
